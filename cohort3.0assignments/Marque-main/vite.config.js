@@ -1,8 +1,9 @@
+
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import taiwlindcss from '@tailwindcss/vite'
+import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), taiwlindcss()],
+  plugins: [react(), tailwindcss()],
+  base: '/Cohort_3.0/cohort3.0assignments/Marque-main/',
 })
